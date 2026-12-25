@@ -10,7 +10,7 @@ public class Main {
       try {
         QuadraticHttpServer.start();
       } catch (IOException e) {
-        throw new UncheckedIOException("Не удалось запустить HTTP-сервер :(", e);
+        throw new UncheckedIOException("Не удалось запустить HTTP-сервер", e);
       }
       return;
     }
