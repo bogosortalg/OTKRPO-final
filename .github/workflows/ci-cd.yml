@@ -200,7 +200,7 @@ jobs:
   publish:
     name: Publish tested image to GHCR
     needs: build
-    if: github.event_name != 'pull_request' && (github.ref == 'refs/heads/master' || github.ref == 'refs/heads/hw-3')
+    if: github.event_name != 'pull_request' && (github.ref == 'refs/heads/main' || github.ref == 'refs/heads/hw-3')
     runs-on: ubuntu-latest
     permissions:
       packages: write
